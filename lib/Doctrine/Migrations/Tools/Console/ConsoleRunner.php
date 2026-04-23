@@ -100,7 +100,7 @@ class ConsoleRunner
     /** @param DoctrineCommand[] $commands */
     public static function createApplication(array $commands = [], ?DependencyFactory $dependencyFactory = null): Application
     {
-        $version = InstalledVersions::getVersion('doctrine/migrations');
+        $version = InstalledVersions::getVersion('notauniondev/migrations');
         assert($version !== null);
         $cli = new Application('Doctrine Migrations', $version);
         $cli->setCatchExceptions(true);
